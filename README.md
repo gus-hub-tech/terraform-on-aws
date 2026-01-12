@@ -215,3 +215,17 @@ To destroy the infrastructure:
 ```bash
 terraform destroy
 ```
+
+https://github.com/user-attachments/assets/72499644-3c5a-4fa0-b749-896060ee439c
+
+https://github.com/user-attachments/assets/656766a9-a104-4bb2-aaef-704ddaa89b33
+
+https://github.com/user-attachments/assets/a2af024a-ab39-4f8c-88af-69bafa05747c
+
+https://github.com/user-attachments/assets/60d8e90a-69ed-4ed8-a903-10313d7159ee
+
+
+
+
+
+
